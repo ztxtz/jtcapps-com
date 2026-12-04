@@ -21,3 +21,6 @@
 .weight-only .record-device{width:300px;right:22%;transform:rotate(7deg)}
 .weight-only .record-note{bottom:60px}
 @media(max-width:760px){.weight-only{height:720px;margin-top:38px}.weight-only .record-device{width:270px;right:calc(50% - 135px);transform:rotate(5deg)}.weight-only .record-note{bottom:40px}}
+
+.store-badge { display: inline-flex; vertical-align: middle; }
+.store-badge img { display: block; width: 144px; height: auto; }
