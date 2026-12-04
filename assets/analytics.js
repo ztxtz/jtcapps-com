@@ -6,7 +6,7 @@
   const id = script && script.dataset.websiteId;
   const domain = location.hostname;
   const allowed = ['caloza.app', 'blog.caloza.app', 'jtcapps.com', 'www.jtcapps.com'];
-  const safePage = !/^\/(privacy|terms|data-request|support|ios|unfeast\/(privacy|consumer-health|support|terms))(\/|$)/.test(location.pathname);
+  const safePage = !/^\/(privacy|terms|data-request|support|ios|(unfeast|habumi|hold-the-scroll)\/(privacy|consumer-health|support|terms))(\/|$)/.test(location.pathname);
   if (!id || !allowed.includes(domain) || !safePage || navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true) return;
   const endpoint = 'https://analytics.jtcapps.com';
   const add = (src, attrs) => {
